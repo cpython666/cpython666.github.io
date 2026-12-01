@@ -3,6 +3,62 @@ export const navigationData = [
         title: 'Agent',
         items: [
             {
+                "link": "https://github.com/earendil-works/pi",
+                "icon": "/logos/github.png",
+                "title": "Pi",
+                "desc": "可扩展的开源 Agent 框架，自带编码命令行和 TypeScript SDK，也能用扩展、技能和主题改成自己的工作流。",
+                "categories": ["AI", "Agent", "开源"]
+            },
+            {
+                "link": "https://github.com/pingdotgg/t3code",
+                "icon": "/logos/github.png",
+                "title": "T3 Code",
+                "desc": "在本机统一操控已经登录的 Claude Code、Codex 等编码 Agent，桌面、网页和手机看到同一条对话。",
+                "categories": ["AI", "Agent", "开源"]
+            },
+            {
+                "link": "https://github.com/web-infra-dev/midscene",
+                "icon": "/logos/github.png",
+                "title": "Midscene",
+                "desc": "用自然语言做视觉端到端测试，让 GUI Agent 像用户一样查看并操作网页、手机和桌面界面。",
+                "categories": ["AI", "Agent", "开源"]
+            },
+            {
+                "link": "https://github.com/lexmount/moli",
+                "icon": "/logos/github.png",
+                "title": "Moli",
+                "desc": "面向 AI Agent 的开源无头浏览器，用来读取网页、检索并完成浏览器操作。",
+                "categories": ["AI", "Agent", "开源"]
+            },
+            {
+                "link": "https://github.com/vercel-labs/screen-relay",
+                "icon": "/logos/github.png",
+                "title": "screen-relay",
+                "desc": "把桌面串流到浏览器，人和 Agent 可以用命令对同一会话截图、点击和输入。",
+                "categories": ["AI", "Agent", "开源"]
+            },
+            {
+                "link": "https://github.com/google-gemini/gemini-api-cli",
+                "icon": "/logos/github.png",
+                "title": "Gemini API CLI",
+                "desc": "实验性的 Gemini API 命令行，供已有编码 Agent 调用模型、生成媒体、分析文件或启动托管 Agent。",
+                "categories": ["AI", "Agent", "开源"]
+            },
+            {
+                "link": "https://github.com/wangzan101/Mika",
+                "icon": "/logos/github.png",
+                "title": "Mika",
+                "desc": "跑在 Android 本机的开源助手，在后台屏幕里操作应用和网页，不打断正在使用的界面。",
+                "categories": ["AI", "Agent", "开源"]
+            },
+            {
+                "link": "https://github.com/WecomTeam/wecom-cli",
+                "icon": "/logos/github.png",
+                "title": "企业微信 CLI",
+                "desc": "企业微信开放平台的命令行工具，人和 AI Agent 都能在终端处理消息、文档、日程、会议和待办。",
+                "categories": ["AI", "Agent", "开源"]
+            },
+            {
                 "link": "https://poki.bot/",
                 "icon": "/logos/poki.png",
                 "title": "Poki",
@@ -164,6 +220,48 @@ export const navigationData = [
         title: 'Skill',
         items: [
             {
+                "link": "https://github.com/obsidianmd/obsidian-skills",
+                "icon": "/logos/github.png",
+                "title": "Obsidian Skills",
+                "desc": "按 Agent Skills 规范编写，教 Agent 使用 Obsidian，以及 Markdown、Bases 和 JSON Canvas。",
+                "categories": ["Skill", "Agent Skill", "GitHub"]
+            },
+            {
+                "link": "https://github.com/remotion-dev/skills",
+                "icon": "/logos/github.png",
+                "title": "Remotion Skills",
+                "desc": "Remotion 维护的 Agent Skills，把在 Remotion 项目里做视频的实践提供给编码 Agent。",
+                "categories": ["Skill", "Agent Skill", "GitHub"]
+            },
+            {
+                "link": "https://github.com/LottieFiles/motion-design-skill",
+                "icon": "/logos/github.png",
+                "title": "Motion Design Skill",
+                "desc": "给 AI Agent 的动效原则，先定节奏、缓动和编排，再落到 CSS、GSAP、Lottie 等实现。",
+                "categories": ["Skill", "Agent Skill", "GitHub"]
+            },
+            {
+                "link": "https://github.com/oil-oil/oil-ui",
+                "icon": "/logos/github.png",
+                "title": "Oil UI",
+                "desc": "给编码 Agent 用的界面设计技能，先确定视觉方向，再对照浏览器截图打磨。",
+                "categories": ["Skill", "Agent Skill", "GitHub"]
+            },
+            {
+                "link": "https://github.com/GoogleChrome/modern-web-guidance",
+                "icon": "/logos/github.png",
+                "title": "Modern Web Guidance",
+                "desc": "一组给编码 Agent 的现代 Web 技能，提供平台实践和兼容性信息，并检查过时写法。由 Chrome、Edge、Firefox 与 MDN 共同维护。",
+                "categories": ["Skill", "Agent Skill", "GitHub"]
+            },
+            {
+                "link": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
+                "icon": "/logos/github.png",
+                "title": "Claude Code Ultimate Guide",
+                "desc": "Claude Code 的使用与工程实践指南，涵盖智能体工作流、技能、MCP 和配套资料。",
+                "categories": ["Skill", "文档", "GitHub"]
+            },
+            {
                 "link": "https://github.com/storytold/craft-anything",
                 "icon": "/logos/github.png",
                 "title": "Craft Anything",
@@ -300,6 +398,13 @@ export const navigationData = [
         title: 'AI文档办公',
         items: [
             {
+                "link": "https://github.com/baidu/Unlimited-OCR",
+                "icon": "/logos/github.png",
+                "title": "Unlimited OCR",
+                "desc": "百度开源的文档解析模型，面向超长文档，在一次请求里结合跨页内容解析。",
+                "categories": ["AI", "文档", "开源"]
+            },
+            {
                 "link": "https://chatdoc.com/",
                 "icon": "/logos/chatdoc.png",
                 "title": "ChatDOC",
@@ -359,6 +464,60 @@ export const navigationData = [
                 "title": "火山写作",
                 "desc": "火山写作是由字节跳动推出的，集成创作、润色、纠错、改写、翻译等能力的中英文 AI 写作助手。"
             }
+        ]
+    },
+    {
+        title: '视频和创作',
+        items: [
+            {
+                "link": "https://github.com/remotion-dev/remotion",
+                "icon": "/logos/github.png",
+                "title": "Remotion",
+                "desc": "用 React 以代码制作视频，也可以交互编辑或交给 Agent 生成。部分商业使用需要公司许可。",
+                "categories": ["视频", "React", "创作"]
+            },
+            {
+                "link": "https://github.com/storytold/artcraft",
+                "icon": "/logos/github.png",
+                "title": "ArtCraft",
+                "desc": "图像和视频的 AI 创作工具，可在二维或三维场景里安排构图、角色和镜头后再生成。",
+                "categories": ["视频", "图像", "开源"]
+            },
+            {
+                "link": "https://github.com/storytold/filmcraft",
+                "icon": "/logos/github.png",
+                "title": "FilmCraft",
+                "desc": "用 Rust 编写的开源非线性视频编辑器，剪辑命令也可以交给 AI Agent 执行。",
+                "categories": ["视频", "剪辑", "开源"]
+            },
+            {
+                "link": "https://github.com/OpenBMB/VoxCPM",
+                "icon": "/logos/github.png",
+                "title": "VoxCPM",
+                "desc": "OpenBMB 开源的语音合成，可按文字描述设计音色，也能用短参考音频克隆声音。",
+                "categories": ["语音", "创作", "开源"]
+            },
+            {
+                "link": "https://github.com/m-bain/whisperX",
+                "icon": "/logos/github.png",
+                "title": "WhisperX",
+                "desc": "基于 Whisper 的语音识别，提供词级时间戳，并可区分说话人。",
+                "categories": ["语音", "字幕", "开源"]
+            },
+            {
+                "link": "https://github.com/shinyobjectz/raea",
+                "icon": "/logos/github.png",
+                "title": "raea",
+                "desc": "实验性创作应用：用对话让 AI 写成 React 和 TypeScript，在本机 GPU 上渲染视频、动效、3D 和游戏。",
+                "categories": ["视频", "3D", "创作"]
+            },
+            {
+                "link": "https://github.com/basketikun/infinite-canvas",
+                "icon": "/logos/github.png",
+                "title": "无限画布",
+                "desc": "开源的图片创作工作台，把画布编排、AI 生图、参考图编辑、对话助手和提示词库放在一起。仍在开发，不保证旧数据兼容。",
+                "categories": ["图像", "创作", "开源"]
+            },
         ]
     },
     {
@@ -699,6 +858,27 @@ export const navigationData = [
     {
         title: '前端',
         items: [
+            {
+                link: 'https://github.com/oxc-project/oxc',
+                icon: '/logos/github.png',
+                title: 'Oxc',
+                desc: '用 Rust 编写的 JavaScript 与 TypeScript 工具集，提供解析、转换、压缩、语法检查和格式化。',
+                categories: ['前端', 'JavaScript', '开源']
+            },
+            {
+                link: 'https://github.com/cosscom/ui',
+                icon: '/logos/github.png',
+                title: 'coss ui',
+                desc: 'Cal.com 的 React 组件库，基于 Base UI 和 Tailwind CSS，组件可复制进自己的项目。',
+                categories: ['前端', 'React', '开源']
+            },
+            {
+                link: 'https://github.com/egoist/mygo',
+                icon: '/logos/github.png',
+                title: 'MyGo',
+                desc: '用 Go 编写桌面和移动应用，界面可以用系统网页视图，也可以用纯 Go 绘制。',
+                categories: ['前端', '桌面', '开源']
+            },
             {
                 link: 'https://x.com/guanmo_ai/status/2124714808779972850',
                 icon: '/logos/x.svg',
@@ -1691,6 +1871,13 @@ export const navigationData = [
         title: '其他工具',
         items: [
             {
+                "link": "https://github.com/shirudo-dev/shirudo",
+                "icon": "/logos/github.png",
+                "title": "shirudo",
+                "desc": "Linux 上基于 BPF 的安全平台。启动后仅允许已签名加载器载入 BPF 程序，并可下发签名微补丁。目前为预发布。",
+                "categories": ["安全", "Linux", "开源"]
+            },
+            {
                 "link": "https://www.7-zip.org/",
                 "icon": "/logos/7zip.png",
                 "title": "7-Zip",
@@ -1744,6 +1931,13 @@ export const navigationData = [
     {
         title: '效率工具',
         items: [
+            {
+                "link": "https://github.com/wquguru/cicada",
+                "icon": "/logos/github.png",
+                "title": "知了 Cicada",
+                "desc": "开源的实时字幕工具，为通话和直播提供双语字幕、同声传译和会议纪要。",
+                "categories": ["效率工具", "字幕", "开源"]
+            },
             {
                 "link": "https://github.com/fuqiuluo/ice3tier",
                 "icon": "/logos/github.png",
