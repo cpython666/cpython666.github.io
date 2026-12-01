@@ -1,23 +1,24 @@
 # 资源导航
 
-站长整理的 555 个网站和工具，来自 https://cpython666.github.io/nav/ 。每条是“名称：简介 `标签`”，同一网站可能出现在多个分类。
+站长整理的 582 个网站和工具，来自 https://cpython666.github.io/nav/ 。每条是“名称：简介 `标签`”，同一网站可能出现在多个分类。
 
 ## 分类目录
 
-- Agent（6）
+- Agent（14）
 - AI聊天对话（10）
 - AI代码编程（7）
-- Skill（3）
+- Skill（9）
 - AI模型检测（2）
 - AI图像绘画（11）
 - AI 3D（2）
-- AI文档办公（10）
+- AI文档办公（11）
+- 视频和创作（7）
 - 认识我（9）
 - 网站导航（9）
 - 编程（14）
 - 比赛（3）
 - 刷题（4）
-- 前端（21）
+- 前端（24）
 - 前端待整理（9）
 - Github项目（5）
 - Python库（4）
@@ -33,8 +34,8 @@
 - 接口调试（5）
 - 网站统计（2）
 - 监控管理（8）
-- 其他工具（8）
-- 效率工具（27）
+- 其他工具（9）
+- 效率工具（28）
 - 调试运行（16）
 - 代码混淆（13）
 - 指纹相关（20）
@@ -60,6 +61,14 @@
 
 ## Agent
 
+- [Pi](https://github.com/earendil-works/pi)：可扩展的开源 Agent 框架，自带编码命令行和 TypeScript SDK，也能用扩展、技能和主题改成自己的工作流。 `AI / Agent / 开源`
+- [T3 Code](https://github.com/pingdotgg/t3code)：在本机统一操控已经登录的 Claude Code、Codex 等编码 Agent，桌面、网页和手机看到同一条对话。 `AI / Agent / 开源`
+- [Midscene](https://github.com/web-infra-dev/midscene)：用自然语言做视觉端到端测试，让 GUI Agent 像用户一样查看并操作网页、手机和桌面界面。 `AI / Agent / 开源`
+- [Moli](https://github.com/lexmount/moli)：面向 AI Agent 的开源无头浏览器，用来读取网页、检索并完成浏览器操作。 `AI / Agent / 开源`
+- [screen-relay](https://github.com/vercel-labs/screen-relay)：把桌面串流到浏览器，人和 Agent 可以用命令对同一会话截图、点击和输入。 `AI / Agent / 开源`
+- [Gemini API CLI](https://github.com/google-gemini/gemini-api-cli)：实验性的 Gemini API 命令行，供已有编码 Agent 调用模型、生成媒体、分析文件或启动托管 Agent。 `AI / Agent / 开源`
+- [Mika](https://github.com/wangzan101/Mika)：跑在 Android 本机的开源助手，在后台屏幕里操作应用和网页，不打断正在使用的界面。 `AI / Agent / 开源`
+- [企业微信 CLI](https://github.com/WecomTeam/wecom-cli)：企业微信开放平台的命令行工具，人和 AI Agent 都能在终端处理消息、文档、日程、会议和待办。 `AI / Agent / 开源`
 - [Poki](https://poki.bot/)：开源的 iPhone Agent，在手机上阅读屏幕并操作真实应用，用对话完成跨应用任务。 `AI / Agent / 开源`
 - [DeepSeek Harness](https://www.deepseek.com/harness/)：DeepSeek 开源智能体工作台，支持文档、表格、编程与定时任务，可通过插件扩展能力。 `AI / Agent / 开源`
 - [OpenClaw（小龙虾）](https://openclaw.ai/)：可在本机运行的开源 AI 助手，通过聊天应用处理邮件、日程和自动化任务。 `AI / Agent / 开源`
@@ -92,6 +101,12 @@
 
 ## Skill
 
+- [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills)：按 Agent Skills 规范编写，教 Agent 使用 Obsidian，以及 Markdown、Bases 和 JSON Canvas。 `Skill / Agent Skill / GitHub`
+- [Remotion Skills](https://github.com/remotion-dev/skills)：Remotion 维护的 Agent Skills，把在 Remotion 项目里做视频的实践提供给编码 Agent。 `Skill / Agent Skill / GitHub`
+- [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill)：给 AI Agent 的动效原则，先定节奏、缓动和编排，再落到 CSS、GSAP、Lottie 等实现。 `Skill / Agent Skill / GitHub`
+- [Oil UI](https://github.com/oil-oil/oil-ui)：给编码 Agent 用的界面设计技能，先确定视觉方向，再对照浏览器截图打磨。 `Skill / Agent Skill / GitHub`
+- [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)：一组给编码 Agent 的现代 Web 技能，提供平台实践和兼容性信息，并检查过时写法。由 Chrome、Edge、Firefox 与 MDN 共同维护。 `Skill / Agent Skill / GitHub`
+- [Claude Code Ultimate Guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)：Claude Code 的使用与工程实践指南，涵盖智能体工作流、技能、MCP 和配套资料。 `Skill / 文档 / GitHub`
 - [Craft Anything](https://github.com/storytold/craft-anything)：开源的 CLI / MCP 工具，查看网站或应用如何实现，再让 Agent 做出自己的版本。需有权检查并遵守许可。 `AI / Skill / 开源`
 - [Ponytail](https://github.com/DietrichGebert/ponytail)：Ponytail 是一个面向多种 AI 编码助手的跨平台技能库与插件项目，聚焦把可复用的 agent skill、规则和工作流沉淀下来。 `Skill / Agent Skill / GitHub`
 - [Holo Card Studio](https://github.com/EverettFish/holo-card-studio)：用于创建全息卡片效果的开源 Skill 项目。 `Skill / GitHub`
@@ -122,6 +137,7 @@
 
 ## AI文档办公
 
+- [Unlimited OCR](https://github.com/baidu/Unlimited-OCR)：百度开源的文档解析模型，面向超长文档，在一次请求里结合跨页内容解析。 `AI / 文档 / 开源`
 - [ChatDOC](https://chatdoc.com/)：ChatDOC 是一款基于 ChatGPT 的文件阅读助手，可以快速从文档（.pdf、.doc、.docx、.md、.epub、扫描文件）中提取、定位和汇总信息。
 - [ChatPDF](https://www.chatpdf.com/)：AI 识别 PDF 内容并且发起对话
 - [PandaGPT](https://www.pandagpt.io/)：AI 阅读文档，生成知识图谱，回答问题。
@@ -132,6 +148,16 @@
 - [Effidit](https://effidit.qq.com/)：Effidit 是腾讯人工智能实验室开发的一款写作助手，旨在探索利用人工智能技术提高写作效率和创作体验。
 - [爱改写](https://www.aigaixie.com/)：基于 NLP 自然语言技术支持为您提供中英文查词解释、释义改写、同义词识别、文本纠错、内容原创度查询一站式服务。
 - [火山写作](https://www.writingo.net/)：火山写作是由字节跳动推出的，集成创作、润色、纠错、改写、翻译等能力的中英文 AI 写作助手。
+
+## 视频和创作
+
+- [Remotion](https://github.com/remotion-dev/remotion)：用 React 以代码制作视频，也可以交互编辑或交给 Agent 生成。部分商业使用需要公司许可。 `视频 / React / 创作`
+- [ArtCraft](https://github.com/storytold/artcraft)：图像和视频的 AI 创作工具，可在二维或三维场景里安排构图、角色和镜头后再生成。 `视频 / 图像 / 开源`
+- [FilmCraft](https://github.com/storytold/filmcraft)：用 Rust 编写的开源非线性视频编辑器，剪辑命令也可以交给 AI Agent 执行。 `视频 / 剪辑 / 开源`
+- [VoxCPM](https://github.com/OpenBMB/VoxCPM)：OpenBMB 开源的语音合成，可按文字描述设计音色，也能用短参考音频克隆声音。 `语音 / 创作 / 开源`
+- [WhisperX](https://github.com/m-bain/whisperX)：基于 Whisper 的语音识别，提供词级时间戳，并可区分说话人。 `语音 / 字幕 / 开源`
+- [raea](https://github.com/shinyobjectz/raea)：实验性创作应用：用对话让 AI 写成 React 和 TypeScript，在本机 GPU 上渲染视频、动效、3D 和游戏。 `视频 / 3D / 创作`
+- [无限画布](https://github.com/basketikun/infinite-canvas)：开源的图片创作工作台，把画布编排、AI 生图、参考图编辑、对话助手和提示词库放在一起。仍在开发，不保证旧数据兼容。 `图像 / 创作 / 开源`
 
 ## 认识我
 
@@ -189,6 +215,9 @@
 
 ## 前端
 
+- [Oxc](https://github.com/oxc-project/oxc)：用 Rust 编写的 JavaScript 与 TypeScript 工具集，提供解析、转换、压缩、语法检查和格式化。 `前端 / JavaScript / 开源`
+- [coss ui](https://github.com/cosscom/ui)：Cal.com 的 React 组件库，基于 Base UI 和 Tailwind CSS，组件可复制进自己的项目。 `前端 / React / 开源`
+- [MyGo](https://github.com/egoist/mygo)：用 Go 编写桌面和移动应用，界面可以用系统网页视图，也可以用纯 Go 绘制。 `前端 / 桌面 / 开源`
 - [观默 UI 微交互动效合集（第4期）](https://x.com/guanmo_ai/status/2124714808779972850)：UI 微交互动效演示视频（第 4 期），含纸飞机、滑动确认、环形下载和清单勾选。只有原帖，没有独立官网或仓库。 `视频 / 动效 / 灵感`
 - [React](https://react.dev/)：The library for web and native user interfaces `前端 / React / Web`
 - [Vue](https://cn.vuejs.org/)：渐进式JavaScript 框架，易学易用，性能出色，适用场景丰富的 Web 前端框架。 `前端 / Vue / Web`
@@ -371,6 +400,7 @@
 
 ## 其他工具
 
+- [shirudo](https://github.com/shirudo-dev/shirudo)：Linux 上基于 BPF 的安全平台。启动后仅允许已签名加载器载入 BPF 程序，并可下发签名微补丁。目前为预发布。 `安全 / Linux / 开源`
 - [7-Zip](https://www.7-zip.org/)：免费开源的文件压缩与解压工具，支持 7z、ZIP 等格式的压缩和解压，以及 RAR 等格式的解压。 `压缩 / 解压 / 开源`
 - [SmsForwarder](https://github.com/pppscn/SmsForwarder)：短信转发器——监控 Android 手机短信、来电、APP 通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。
 - [notepad--](https://github.com/cxasm/notepad--)：一个支持 windows/linux/mac 的文本编辑器，目标是做中国人自己的编辑器，来自中国。干翻 notepad++。
@@ -382,6 +412,7 @@
 
 ## 效率工具
 
+- [知了 Cicada](https://github.com/wquguru/cicada)：开源的实时字幕工具，为通话和直播提供双语字幕、同声传译和会议纪要。 `效率工具 / 字幕 / 开源`
 - [ice3tier](https://github.com/fuqiuluo/ice3tier)：自建的机器组网：每台机器一个虚拟网卡和虚拟 IP，能直连就直连，不行就走自己的中继。带网页管理界面。 `效率工具 / 组网 / 开源`
 - [CalmBar](https://calmbar.bujic.cc/)：开源的 macOS 菜单栏面板，把温控、充电上限、剪贴板和录屏收在一处。仅支持 macOS 14 及以上。 `效率工具 / macOS / 开源`
 - [DBX](https://dbxio.com/cn)：开源数据库客户端，可查询 MySQL、PostgreSQL、MongoDB、Redis，也能通过 MCP 给 Agent 使用。 `效率工具 / 数据库 / 开源`
