@@ -100,6 +100,34 @@ export const navigationData = [
                 "desc": "在本地跑一个网关，把模型供应商添加一次后，就能在 Codex、Claude Code、Gemini CLI 等 Agent 里一键切换模型。",
                 "categories": ["AI", "Agent", "开源"]
             },
+            {
+                "link": "https://github.com/HanaokaYuzu/Gemini-API",
+                "icon": "/logos/default.png",
+                "title": "Gemini-API",
+                "desc": "用 Python 接 Gemini 网页版，走登录态，不用官方 API 密钥。",
+                "categories": ["AI", "Agent", "开源"]
+            },
+            {
+                "link": "https://github.com/Nativu5/Gemini-FastAPI",
+                "icon": "/logos/default.png",
+                "title": "Gemini-FastAPI",
+                "desc": "把网页版 Gemini 包成 OpenAI 兼容接口，用登录 cookie，不用 Google API 密钥。",
+                "categories": ["AI", "Agent", "开源"]
+            },
+            {
+                "link": "https://github.com/zexadev/gemini-web2api-go",
+                "icon": "/logos/default.png",
+                "title": "gemini-web2api-go",
+                "desc": "把 Gemini 网页反代成 OpenAI 兼容和 Gemini 原生接口，自己部署，不用 API 密钥。",
+                "categories": ["AI", "Agent", "开源"]
+            },
+            {
+                "link": "https://github.com/BUKOWSKIREAL/magpie-gemini-web",
+                "icon": "/logos/default.png",
+                "title": "magpie-gemini-web",
+                "desc": "给 Magpie 接 Google AI Studio 和 Gemini 网页。和上面的 magpie 官网不是同一个项目。",
+                "categories": ["AI", "Agent", "开源"]
+            },
         ]
     },
     {
@@ -1649,6 +1677,13 @@ export const navigationData = [
                 "icon": "/logos/cip.png",
                 "title": "cip.cc",
                 "desc": "查IP(cip)网站, 提供免费的IP查询服务,命令行查询IP, 并且支持PC网站, 手机网站, 命令行(Windows/UNIX/Linux)三大平台, 是个多平台的IP查询网站。"
+            },
+            {
+                "link": "https://ipdata.co/pricing",
+                "icon": "/logos/default.png",
+                "title": "ipdata",
+                "desc": "查 IP 的位置、网络归属、VPN 和威胁。免费档每天 1000 次查到城市，之后国家和网络不限。",
+                "categories": ["IP", "在线工具"]
             },
             {
                 "link": "https://carbon.now.sh/",
