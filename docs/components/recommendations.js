@@ -1,11 +1,13 @@
 export const recommendationGroups = [
   {
     id: 'sponsors', title: '赞助', label: '感谢支持',
-    description: '感谢这些伙伴，让分享可以一直继续。',
+    description: '站长自用的基础设施与工具。阿里云、腾讯云目前均有在用服务器；推广优惠以官方页面为准。',
     items: [
       { name: '莱卡云', cover: 'lcayun.webp', category: '云服务器', description: '为博客、个人网站与学习项目，找一台合适的云服务器。', tags: ['网站部署', '云主机'], link: 'https://www.lcayun.com/aff/DECEDOZS', cta: '了解产品' },
       { name: '猿人学', cover: 'yuanrenxue.webp', category: '爬虫学习', description: '通过实战题目练习数据采集，积累爬虫与逆向经验。', tags: ['实战练习', '技术进阶'], link: 'https://match.yuanrenxue.cn/', cta: '去挑战' },
       { name: '青果网络', cover: 'qingguo.webp', category: '代理 IP', description: '按项目需求选择代理 IP，为数据采集准备网络资源。', tags: ['代理 IP', '数据采集'], link: 'https://www.qg.net/product/proxyip.html?source=star', cta: '了解产品' },
+      { name: '阿里云', logo: 'aliyun.png', tone: 'cloud-partner aliyun', category: '云服务器', description: '云服务器、数据库与对象存储。站长目前仍有在用服务器。', tags: ['站长自用', '官方上云特惠'], link: 'https://www.aliyun.com/minisite/goods?source=5176.29345612&userCode=u8dpopon', cta: '查看官方活动' },
+      { name: '腾讯云', logo: 'tencent.png', tone: 'cloud-partner tencent', category: '云服务器', description: '云服务器、存储与云上开发。站长目前仍有在用服务器。', tags: ['站长自用', '官方精选福利'], link: 'https://cloud.tencent.com/act/cps/redirect?redirect=2446&cps_key=56908f3c8fd371b0ac4e28de089e1100&from=console', cta: '查看官方活动' },
     ],
   },
   {

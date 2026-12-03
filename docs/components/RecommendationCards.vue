@@ -93,5 +93,19 @@ const imageSource = logo => logo.startsWith('/') ? logo : `/imgs/recommendations
   .recommendation-grid, .section-products .recommendation-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .section-heading h2 { font-size: 23px; }
 }
+.cloud-partner { position: relative; min-height: 200px; border-color: #d7dce5; box-shadow: inset 0 1px 0 #ffffffc7, 0 8px 24px -16px #0f172a42; }
+.cloud-partner.aliyun { --accent: #a64717; background: radial-gradient(120% 100% at 100% 0%, #fb923c32, transparent 58%), linear-gradient(132deg, #ffedd5, #fff7ed 48%, #fed7aa); }
+.cloud-partner.tencent { --accent: #1d559b; background: radial-gradient(120% 100% at 100% 0%, #0284c732, transparent 58%), linear-gradient(132deg, #dbeafe, #eff6ff 48%, #a5d8ff); }
+.cloud-partner .brand-icon { box-sizing: content-box; width: 30px; height: 30px; padding: 7px; border-radius: 12px; background: #fff; box-shadow: 0 4px 12px #0f172a14; }
+.cloud-partner h3 { font-size: 22px; font-weight: 800; }
+.cloud-partner .card-category { margin-left: 53px; margin-top: -9px; }
+.cloud-partner .card-description { color: #334155; }
+.cloud-partner .card-tags { color: #475569; }
+.cloud-partner .card-footer { border-top-color: #0f172a14; }
+.dark .cloud-partner { border-color: #ffffff25; }
+.dark .cloud-partner.aliyun { --accent: #fed7aa; background: linear-gradient(132deg, #431407, #7c2d12 52%, #422006); }
+.dark .cloud-partner.tencent { --accent: #bae6fd; background: linear-gradient(132deg, #0c2448, #164e77 52%, #172554); }
+.dark .cloud-partner .card-description, .dark .cloud-partner .card-tags { color: #e2e8f0; }
+.dark .cloud-partner .card-footer { border-top-color: #ffffff26; }
 @media (prefers-reduced-motion: reduce) { .recommendation-card { transition: none; } .recommendation-card:hover { transform: none; } }
 </style>
